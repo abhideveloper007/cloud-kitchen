@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Spice Haven Cloud Kitchen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white shadow-lg z-50 transition-all duration-300">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-utensils text-3xl text-orange-500"></i>
+                    <h1 class="text-2xl font-bold text-gray-800">Spice Haven</h1>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-orange-500 transition-colors">Home</a>
+                    <a href="index.html#menu" class="text-gray-700 hover:text-orange-500 transition-colors">Menu</a>
+                    <a href="about.html" class="text-orange-500 font-semibold">About</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-orange-500 transition-colors">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-gray-700 hover:text-orange-500">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobileMenu" class="md:hidden bg-white border-t border-gray-200 hidden">
+            <div class="container mx-auto px-4 py-4 space-y-4">
+                <a href="index.html" class="block text-gray-700 hover:text-orange-500 transition-colors">Home</a>
+                <a href="index.html#menu" class="block text-gray-700 hover:text-orange-500 transition-colors">Menu</a>
+                <a href="about.html" class="block text-orange-500 font-semibold">About</a>
+                <a href="contact.html" class="block text-gray-700 hover:text-orange-500 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-16 bg-gradient-to-r from-orange-500 to-red-600">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold text-white mb-6">About Spice Haven</h1>
+            <p class="text-xl md:text-2xl text-orange-100 max-w-3xl mx-auto">
+                Discover the story behind India's favorite cloud kitchen and how we're revolutionizing home food delivery
+            </p>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">Our Story</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        Spice Haven was born from a simple yet powerful vision: to bring authentic, home-cooked Indian meals to busy professionals and families who crave the taste of traditional cooking but don't have the time to prepare it.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-6">
+                        Founded in 2020 by Chef Priya Sharma, a third-generation home cook from Mumbai, our cloud kitchen concept eliminates the overhead costs of traditional restaurants while maintaining the highest standards of food quality and hygiene.
+                    </p>
+                    <p class="text-lg text-gray-600">
+                        We operate from a state-of-the-art cloud kitchen facility where our team of expert chefs prepares fresh meals daily using locally sourced ingredients and traditional family recipes passed down through generations.
+                    </p>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                         alt="Chef preparing Indian food" 
+                         class="rounded-2xl shadow-2xl">
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-orange-500">15+</div>
+                            <div class="text-gray-600">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Achievements</h2>
+                <p class="text-xl text-gray-600">Numbers that tell our success story</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+                        <i class="fas fa-utensils text-4xl text-orange-500 mb-4"></i>
+                        <div class="text-3xl font-bold text-gray-800 mb-2">5000+</div>
+                        <div class="text-gray-600">Meals Delivered</div>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+                        <i class="fas fa-users text-4xl text-orange-500 mb-4"></i>
+                        <div class="text-3xl font-bold text-gray-800 mb-2">2000+</div>
+                        <div class="text-gray-600">Happy Customers</div>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+                        <i class="fas fa-star text-4xl text-orange-500 mb-4"></i>
+                        <div class="text-3xl font-bold text-gray-800 mb-2">4.8</div>
+                        <div class="text-gray-600">Customer Rating</div>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+                        <i class="fas fa-clock text-4xl text-orange-500 mb-4"></i>
+                        <div class="text-3xl font-bold text-gray-800 mb-2">30</div>
+                        <div class="text-gray-600">Min Delivery</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cloud Kitchen Benefits -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Why Cloud Kitchen?</h2>
+                <p class="text-xl text-gray-600">The future of food delivery is here</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="bg-orange-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-leaf text-3xl text-orange-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Fresh & Hygienic</h3>
+                    <p class="text-gray-600">Our cloud kitchen operates under strict hygiene protocols with fresh ingredients sourced daily from local markets.</p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="bg-orange-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-truck text-3xl text-orange-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Fast Delivery</h3>
+                    <p class="text-gray-600">With no dine-in overhead, we focus entirely on preparation and delivery, ensuring your food reaches you hot and fresh.</p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="bg-orange-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-rupee-sign text-3xl text-orange-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Affordable Prices</h3>
+                    <p class="text-gray-600">Lower operational costs mean better prices for you without compromising on quality or taste.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Meet Our Team</h2>
+                <p class="text-xl text-gray-600">The passionate people behind Spice Haven</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                         alt="Chef Priya Sharma" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Chef Priya Sharma</h3>
+                        <p class="text-orange-500 mb-3">Founder & Head Chef</p>
+                        <p class="text-gray-600">A third-generation home cook with 15+ years of experience in traditional Indian cuisine.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                         alt="Chef Rajesh Kumar" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Chef Rajesh Kumar</h3>
+                        <p class="text-orange-500 mb-3">Executive Chef</p>
+                        <p class="text-gray-600">Specializes in North Indian cuisine with expertise in tandoor and curry preparations.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                         alt="Chef Meera Patel" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Chef Meera Patel</h3>
+                        <p class="text-orange-500 mb-3">Sous Chef</p>
+                        <p class="text-gray-600">Expert in South Indian cuisine, specializing in dosas, idlis, and coastal delicacies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i class="fas fa-utensils text-2xl text-orange-500"></i>
+                        <h3 class="text-xl font-bold">Spice Haven</h3>
+                    </div>
+                    <p class="text-gray-300">Bringing authentic Indian flavors to your doorstep with our cloud kitchen.</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-orange-500 transition-colors">Home</a></li>
+                        <li><a href="index.html#menu" class="text-gray-300 hover:text-orange-500 transition-colors">Menu</a></li>
+                        <li><a href="about.html" class="text-orange-500 font-semibold">About</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-orange-500 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><i class="fas fa-phone mr-2"></i>+91 98765 43210</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@spicehaven.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Mumbai, Maharashtra</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-orange-500 transition-colors">
+                            <i class="fab fa-facebook text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-orange-500 transition-colors">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-orange-500 transition-colors">
+                            <i class="fab fa-twitter text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-orange-500 transition-colors">
+                            <i class="fab fa-youtube text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-300">&copy; 2024 Spice Haven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
